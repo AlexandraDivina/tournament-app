@@ -1,0 +1,102 @@
+.standings-container {
+  display: flex;
+  justify-content: center;
+  background: #f0f2f5;
+  min-height: calc(100vh - 200px);
+  padding: 1rem;
+}
+
+.standings-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 1200px;
+}
+
+
+
+.standings-card h2 {
+  margin-bottom: 0.25rem;
+  color: #2c3e50;
+  text-align: center;
+}
+
+.standings-card h3 {
+  margin-bottom: 1rem;
+  color: #7f8c8d;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: normal;
+}
+
+.summary-stats {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.stat-box {
+  background: #3498db;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  text-align: center;
+  min-width: 100px;
+}
+
+.stat-label {
+  display: block;
+  font-size: 0.75rem;
+  opacity: 0.9;
+}
+
+.stat-value {
+  display: block;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  margin-bottom: 1rem;
+}
+
+.standings-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.standings-table th,
+.standings-table td {
+  padding: 0.5rem;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.standings-table th {
+  background: #f8f9fa;
+  font-weight: 600;
+}
+
+.standings-table tbody tr {
+  cursor: pointer;
+}
+
+.standings-table tbody tr:hover {
+  background: #f5f5f5;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 0.6rem;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}

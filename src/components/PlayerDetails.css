@@ -1,0 +1,101 @@
+.player-details-container {
+  display: flex;
+  justify-content: center;
+}
+
+.player-details-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 800px;
+}
+
+.back-button {
+  background: none;
+  border: none;
+  color: #3498db;
+  font-size: 0.9rem;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+.back-button:hover {
+  text-decoration: underline;
+}
+
+.player-header {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #eee;
+}
+
+.player-header h2 {
+  margin-bottom: 0.75rem;
+  color: #2c3e50;
+}
+
+.player-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.stat {
+  display: flex;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+}
+
+.stat-label {
+  font-weight: 600;
+  color: #666;
+}
+
+.stat-value {
+  color: #333;
+}
+
+.player-details-card h3 {
+  margin: 1rem 0 0.5rem;
+  color: #2c3e50;
+  font-size: 1rem;
+}
+
+.matches-history {
+  overflow-x: auto;
+}
+
+.matches-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.matches-table th,
+.matches-table td {
+  padding: 0.5rem;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.matches-table th {
+  background: #f8f9fa;
+  font-weight: 600;
+}
+
+.result-win {
+  color: #27ae60;
+  font-weight: 500;
+}
+
+.result-loss {
+  color: #e74c3c;
+  font-weight: 500;
+}
+
+.result-draw {
+  color: #f39c12;
+  font-weight: 500;
+}

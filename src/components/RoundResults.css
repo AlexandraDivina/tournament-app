@@ -1,0 +1,151 @@
+.results-container {
+  display: flex;
+  justify-content: center;
+}
+
+.results-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 800px;
+}
+
+.results-card h2 {
+  margin-bottom: 1rem;
+  color: #2c3e50;
+  text-align: center;
+}
+
+.stage-selector {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  justify-content: center;
+}
+
+.stage-btn {
+  padding: 0.4rem 1.5rem;
+  background: #ecf0f1;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.stage-btn.active {
+  background: #3498db;
+  color: white;
+  border-color: #3498db;
+}
+
+.round-selector {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.round-btn {
+  padding: 0.3rem 0.8rem;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.round-btn.active {
+  background: #3498db;
+  color: white;
+  border-color: #3498db;
+}
+
+.results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.result-card {
+  background: #f8f9fa;
+  border-radius: 6px;
+  padding: 0.75rem;
+}
+
+.match-result {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.player {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.player:first-child {
+  justify-content: flex-end;
+}
+
+.player strong {
+  font-size: 0.85rem;
+}
+
+.score {
+  font-weight: bold;
+  color: #3498db;
+  background: white;
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  min-width: 40px;
+  text-align: center;
+}
+
+.vs {
+  color: #7f8c8d;
+  font-size: 0.8rem;
+}
+
+.winner {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #ddd;
+  font-size: 0.8rem;
+  color: #27ae60;
+  text-align: center;
+}
+
+.bracket-info {
+  margin-top: 0.25rem;
+  font-size: 0.7rem;
+  color: #888;
+  text-align: center;
+}
+
+.no-results {
+  text-align: center;
+  padding: 2rem;
+  color: #999;
+}
+
+.btn-secondary {
+  width: 100%;
+  padding: 0.6rem;
+  background: white;
+  color: #3498db;
+  border: 1px solid #3498db;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: #ebf5fb;
+}
